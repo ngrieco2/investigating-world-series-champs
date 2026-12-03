@@ -1,6 +1,6 @@
 # Investigating World Series Champions (1995-2025)
 
-This project investigates statistical trends among MLB World Series champions using the Lahman Baseball Database. The analysis includes data visualization, Decision Trees, Random Forests, K-means clustering, and PCA.
+This project investigates statistical trends among MLB World Series champions using the Lahman Baseball Database. The analysis includes data visualization, Decision Trees, Random Forests, and K-means clustering.
 
 ## Instructions
 
