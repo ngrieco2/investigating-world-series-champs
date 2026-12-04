@@ -22,7 +22,7 @@ Nick Grieco
 
 AI Usage Disclosure (Course: CSC 8000 - Programming for ML)  
 Tool used: ChatGPT  
-Purpose: brainstorming and debugging  
-Sample prompts: How can I find probabilities using random forests?, Why is this code giving an error?, How can I save a table I produced into a CSV?  
-Verification: I would edit the code provided and make sure I understood each line of code and what was happening.   
+Purpose: brainstorming, debugging, understanding code, grammar check on writing, presentation preparation  
+Sample prompts: How can I find probabilities using random forests?, Why is this code giving an error?, How can I save a table I produced into a CSV?, Can you further explain this code?, Is this writing grammatically correct?, Does this slide make sense?  
+Verification: I reviewed and modified suggested code and made sure I understood what each section was doing.  
 Authorship: I confirm the submitted work reflects my own understanding and writing.  
