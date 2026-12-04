@@ -20,9 +20,9 @@ Nick Grieco
 
 ## AI Statement
 
-AI Usage Disclosure (Course: CSC 8000 - Programming for ML)
-Tool used: ChatGPT
-Purpose: brainstorming and debugging
-Sample prompts: How can I find probabilities using random forests?, Why is this code giving an error?, How can I save a table I produced into a CSV?
-Verification: I would edit the code provided and make sure I understood each line of code and what was happening. 
-Authorship: I confirm the submitted work reflects my own understanding and writing.
+AI Usage Disclosure (Course: CSC 8000 - Programming for ML)  
+Tool used: ChatGPT  
+Purpose: brainstorming and debugging  
+Sample prompts: How can I find probabilities using random forests?, Why is this code giving an error?, How can I save a table I produced into a CSV?  
+Verification: I would edit the code provided and make sure I understood each line of code and what was happening.   
+Authorship: I confirm the submitted work reflects my own understanding and writing.  
